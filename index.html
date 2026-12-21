@@ -16,7 +16,7 @@
 </head>
 <body>
 <h1>Esep</h1>
-<p class="muted">Обновлено / Жаңыртылды / Updated: 19.12.2026</p>
+<p class="muted">Обновлено / Жаңыртылды / Updated: 21.12.2026</p>
 <nav><a href="#ru">Русский</a><a href="#ky">Кыргызча</a><a href="#en">English</a></nav>
 
 <!-- ============ RU ============ -->
@@ -31,18 +31,21 @@
 <ul>
   <li><b>Аккаунт владельца:</b> email. Пароль хранит Google Firebase Authentication, мы его не видим.</li>
   <li><b>Телефоны продавцов:</b> анонимный идентификатор входа (без имени и email).</li>
-  <li><b>Данные магазина, которые вводите вы:</b> товары и цены, продажи и чеки, остатки, смены и кассовые операции, поставщики и заказы, имена продавцов (PIN хранится только в зашифрованном виде — хеш), клиенты (имя, телефон, долги, бонусы).</li>
+  <li><b>Данные магазина, которые вводите вы:</b> товары и цены, продажи и чеки, остатки, смены и кассовые операции, поставщики (название, телефон, ИНН, банковские реквизиты) и заказы, имена продавцов (PIN хранится только в зашифрованном виде — хеш), клиенты (имя, телефон, долги, бонусы).</li>
   <li><b>Технические данные:</b> идентификатор устройства в приложении; отчёты о сбоях (модель телефона, версия системы и приложения, техническое описание ошибки) — чтобы исправлять ошибки; проверка подлинности приложения (Firebase App Check), чтобы к базе обращалось только настоящее приложение.</li>
 </ul>
 
 <h3>Общий каталог штрихкодов</h3>
-<p>Когда вы добавляете товар со стандартным штрихкодом (EAN-13 / EAN-8), его штрихкод и название могут попасть в общий каталог, чтобы другим магазинам не вводить их заново. Цены, остатки и данные о магазине не передаются. Собственные коды магазина и весовые товары не передаются. Название не связано с вашим именем или email и может остаться в каталоге после удаления аккаунта.</p>
+<p>Когда магазин подключён к облаку, приложение автоматически отправляет в общий каталог штрихкод и название каждого товара со стандартным штрихкодом (EAN-13 / EAN-8), чтобы другим магазинам не вводить их заново. Другие магазины видят эти названия как подсказку и могут их исправить. Цены, остатки и данные о магазине не передаются. Собственные коды магазина и весовые товары не передаются. Название не связано с вашим именем или email и может остаться в каталоге после удаления аккаунта.</p>
+
+<h3>Поиск названия по штрихкоду в интернете</h3>
+<p>Чтобы подсказать название нового товара, приложение отправляет <b>только номер штрихкода</b> в открытые базы товаров: Open Food Facts, Open Products Facts, Open Beauty Facts (Open Food Facts, Франция) и UPCitemdb (США). Если вы сами нажмёте «Google» или «barcode-list.ru», в приложении откроется страница этого сайта с поиском по штрихкоду. Эти сервисы видят номер штрихкода и IP-адрес телефона, как при обычном открытии сайта, и работают по своим политикам конфиденциальности. Данные о магазине, ценах, продажах и покупателях им не передаются.</p>
 
 <h3>3. Камера и фото</h3>
 <p>Камера используется только для сканирования штрихкодов и текста. Распознавание выполняется на телефоне; снимки не сохраняются и не отправляются на сервер.</p>
 
 <h3>4. Зачем мы используем данные</h3>
-<p>Только для работы приложения: синхронизация данных между телефонами одного магазина, вход в аккаунт, исправление ошибок и защита от злоупотреблений. Мы не показываем рекламу, не продаём данные и не передаём их третьим лицам для их собственных целей.</p>
+<p>Только для работы приложения: синхронизация данных между телефонами одного магазина, вход в аккаунт, исправление ошибок и защита от злоупотреблений. Мы не показываем рекламу, не продаём данные и не передаём их третьим лицам для их собственных целей (кроме номера штрихкода при поиске названия, см. выше).</p>
 
 <h3>5. Где хранятся данные и кто имеет доступ</h3>
 <p>Облачные данные хранятся в Google Firebase (Google LLC) в дата-центрах в Европе. Передача шифруется (HTTPS/TLS). Данные магазина видят только телефоны, подключённые к этому магазину по приглашению владельца; другие магазины доступа не имеют. Google обрабатывает данные как поставщик услуг.</p>
@@ -77,18 +80,21 @@
 <ul>
   <li><b>Ээсинин аккаунту:</b> email. Сырсөздү Google Firebase Authentication сактайт, биз аны көрбөйбүз.</li>
   <li><b>Сатуучулардын телефондору:</b> аноним кирүү идентификатору (атысыз жана emailсиз).</li>
-  <li><b>Сиз киргизген дүкөн маалыматы:</b> товарлар жана баалар, сатуулар жана чектер, калдыктар, сменалар жана касса операциялары, жеткирүүчүлөр жана заказдар, сатуучулардын аттары (PIN шифрленген түрдө гана — хеш), кардарлар (аты, телефону, карызы, бонустары).</li>
+  <li><b>Сиз киргизген дүкөн маалыматы:</b> товарлар жана баалар, сатуулар жана чектер, калдыктар, сменалар жана касса операциялары, жеткирүүчүлөр (аталышы, телефону, ИНН, банк реквизиттери) жана заказдар, сатуучулардын аттары (PIN шифрленген түрдө гана — хеш), кардарлар (аты, телефону, карызы, бонустары).</li>
   <li><b>Техникалык маалымат:</b> тиркемедеги түзмөк идентификатору; ката (бузулуу) отчеттору (телефондун модели, система жана тиркеме версиясы, катанын техникалык сүрөттөмөсү) — каталарды оңдоо үчүн; тиркеменин чындыгын текшерүү (Firebase App Check).</li>
 </ul>
 
 <h3>Жалпы штрихкод каталогу</h3>
-<p>Стандарттык штрихкоду (EAN-13 / EAN-8) бар товар кошкондо, анын штрихкоду жана аталышы жалпы каталогго түшүшү мүмкүн, башка дүкөндөр аны кайра киргизбеши үчүн. Баалар, калдыктар жана дүкөн жөнүндө маалымат берилбейт. Дүкөндүн өз коддору жана тараза товарлары берилбейт. Аталыш сиздин атыңыз же emailиңиз менен байланышпайт жана аккаунт өчүрүлгөндөн кийин каталогдо калышы мүмкүн.</p>
+<p>Дүкөн булутка туташканда, тиркеме стандарттык штрихкоду (EAN-13 / EAN-8) бар ар бир товардын штрихкодун жана аталышын жалпы каталогго автоматтык түрдө жөнөтөт, башка дүкөндөр аны кайра киргизбеши үчүн. Башка дүкөндөр бул аталыштарды сунуш катары көрүп, оңдой алышат. Баалар, калдыктар жана дүкөн жөнүндө маалымат берилбейт. Дүкөндүн өз коддору жана тараза товарлары берилбейт. Аталыш сиздин атыңыз же emailиңиз менен байланышпайт жана аккаунт өчүрүлгөндөн кийин каталогдо калышы мүмкүн.</p>
+
+<h3>Штрихкод боюнча аталышты интернеттен издөө</h3>
+<p>Жаңы товардын аталышын сунуштоо үчүн тиркеме <b>штрихкоддун номерин гана</b> ачык товар базаларына жөнөтөт: Open Food Facts, Open Products Facts, Open Beauty Facts (Open Food Facts, Франция) жана UPCitemdb (АКШ). Эгер сиз өзүңүз «Google» же «barcode-list.ru» баскычын бассаңыз, тиркемеде ошол сайттын штрихкод боюнча издөө барагы ачылат. Бул кызматтар сайтты кадимки ачкандагыдай эле штрихкоддун номерин жана телефондун IP-дарегин көрөт жана өз купуялык саясаттары боюнча иштешет. Дүкөн, баалар, сатуулар жана сатып алуучулар жөнүндө маалымат берилбейт.</p>
 
 <h3>3. Камера жана сүрөттөр</h3>
 <p>Камера штрихкодду жана текстти сканерлөө үчүн гана колдонулат. Таануу телефондо аткарылат; сүрөттөр сакталбайт жана серверге жөнөтүлбөйт.</p>
 
 <h3>4. Маалыматты эмне үчүн колдонобуз</h3>
-<p>Тиркеменин иштеши үчүн гана: бир дүкөндүн телефондорунун ортосунда синхрондоштуруу, аккаунтка кирүү, каталарды оңдоо жана кыянаттыктан коргоо. Биз жарнама көрсөтпөйбүз, маалыматты сатпайбыз жана үчүнчү жактарга алардын өз максаттары үчүн бербейбиз.</p>
+<p>Тиркеменин иштеши үчүн гана: бир дүкөндүн телефондорунун ортосунда синхрондоштуруу, аккаунтка кирүү, каталарды оңдоо жана кыянаттыктан коргоо. Биз жарнама көрсөтпөйбүз, маалыматты сатпайбыз жана үчүнчү жактарга алардын өз максаттары үчүн бербейбиз (аталыш издөөдөгү штрихкод номеринен башка, жогоруну караңыз).</p>
 
 <h3>5. Маалымат кайда сакталат жана ким көрө алат</h3>
 <p>Булуттагы маалымат Google Firebase (Google LLC) тарабынан Европадагы дата-борборлордо сакталат. Өткөрүү шифрленет (HTTPS/TLS). Дүкөндүн маалыматын ээсинин чакыруусу менен ошол дүкөнгө туташкан телефондор гана көрөт; башка дүкөндөр көрө албайт.</p>
@@ -120,18 +126,21 @@
 <ul>
   <li><b>Owner account:</b> email address. The password is handled by Google Firebase Authentication; we never see it.</li>
   <li><b>Seller phones:</b> an anonymous sign-in identifier (no name or email).</li>
-  <li><b>Shop data you enter:</b> products and prices, sales and receipts, stock, shifts and cash operations, suppliers and orders, seller names (PINs are stored only as a one-way hash), customers (name, phone, debts, bonus points).</li>
+  <li><b>Shop data you enter:</b> products and prices, sales and receipts, stock, shifts and cash operations, suppliers (name, phone, tax ID, bank details) and orders, seller names (PINs are stored only as a one-way hash), customers (name, phone, debts, bonus points).</li>
   <li><b>Technical data:</b> an in-app device identifier; crash reports (phone model, OS and app version, technical error details) to fix bugs; app integrity checks (Firebase App Check) so that only the genuine app can reach the database.</li>
 </ul>
 
 <h3>Shared barcode catalog</h3>
-<p>When you add a product with a standard barcode (EAN-13 / EAN-8), its barcode and name may be added to a shared catalog so other shops don't have to type it again. Prices, stock and anything about your shop are not shared. A shop's own codes and weighed goods are not shared. The name is not linked to your name or email and may stay in the catalog after you delete your account.</p>
+<p>When a shop is connected to the cloud, the app automatically sends the barcode and name of each product with a standard barcode (EAN-13 / EAN-8) to a shared catalog, so other shops don't have to type it again. Other shops see these names as suggestions and can correct them. Prices, stock and anything about your shop are not shared. A shop's own codes and weighed goods are not shared. The name is not linked to your name or email and may stay in the catalog after you delete your account.</p>
+
+<h3>Looking up names by barcode online</h3>
+<p>To suggest a name for a new product, the app sends <b>only the barcode number</b> to open product databases: Open Food Facts, Open Products Facts, Open Beauty Facts (Open Food Facts, France) and UPCitemdb (USA). If you tap "Google" or "barcode-list.ru" yourself, that site's barcode search page opens inside the app. These services see the barcode number and the phone's IP address, as with any website, and follow their own privacy policies. No information about your shop, prices, sales or customers is sent to them.</p>
 
 <h3>3. Camera and photos</h3>
 <p>The camera is used only to scan barcodes and text. Recognition happens on the phone; images are not stored or uploaded.</p>
 
 <h3>4. How we use data</h3>
-<p>Only to run the app: syncing between a shop's phones, sign-in, fixing bugs and preventing abuse. We show no ads, do not sell data and do not share it with third parties for their own purposes.</p>
+<p>Only to run the app: syncing between a shop's phones, sign-in, fixing bugs and preventing abuse. We show no ads, do not sell data and do not share it with third parties for their own purposes (apart from the barcode number in name lookups, see above).</p>
 
 <h3>5. Where data is stored and who can see it</h3>
 <p>Cloud data is stored by Google Firebase (Google LLC) in data centres in Europe. Data is encrypted in transit (HTTPS/TLS). A shop's data is visible only to phones that joined that shop by the owner's invitation; other shops cannot access it. Google processes the data as our service provider.</p>
