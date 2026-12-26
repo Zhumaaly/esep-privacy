@@ -16,7 +16,7 @@
 </head>
 <body>
 <h1>Esep</h1>
-<p class="muted">Обновлено / Жаңыртылды / Updated: 21.12.2026</p>
+<p class="muted">Обновлено / Жаңыртылды / Updated: 26.12.2026</p>
 <nav><a href="#ru">Русский</a><a href="#ky">Кыргызча</a><a href="#en">English</a></nav>
 
 <!-- ============ RU ============ -->
@@ -25,14 +25,14 @@
 <p>Esep — приложение-касса для магазинов: сканирование товаров, чеки, остатки и отчёты. Эта политика объясняет, какие данные обрабатывает приложение, где они хранятся и как их удалить. Разработчик: <b>Zhumaaly Nurmoldoev</b>, контакт: <b><a href="mailto:aiaionai19@gmail.com">aiaionai19@gmail.com</a></b>.</p>
 
 <h3>1. Без облака данные остаются на телефоне</h3>
-<p>Если магазин не подключён к облаку, все данные (товары, продажи, клиенты, смены, настройки) хранятся только в памяти телефона и никуда не отправляются.</p>
+<p>Если магазин не подключён к облаку, все данные (товары, продажи, клиенты, смены, настройки) хранятся только в памяти телефона и никуда не отправляются. И без облака приложение может отправить только технические данные (отчёты о сбоях и проверка подлинности, см. раздел 2) и номер штрихкода при поиске названия.</p>
 
 <h3>2. Какие данные мы получаем при облачной синхронизации</h3>
 <ul>
   <li><b>Аккаунт владельца:</b> email. Пароль хранит Google Firebase Authentication, мы его не видим.</li>
   <li><b>Телефоны продавцов:</b> анонимный идентификатор входа (без имени и email).</li>
   <li><b>Данные магазина, которые вводите вы:</b> товары и цены, продажи и чеки, остатки, смены и кассовые операции, поставщики (название, телефон, ИНН, банковские реквизиты) и заказы, имена продавцов (PIN хранится только в зашифрованном виде — хеш), клиенты (имя, телефон, долги, бонусы).</li>
-  <li><b>Технические данные:</b> идентификатор устройства в приложении; отчёты о сбоях (модель телефона, версия системы и приложения, техническое описание ошибки) — чтобы исправлять ошибки; проверка подлинности приложения (Firebase App Check), чтобы к базе обращалось только настоящее приложение.</li>
+  <li><b>Технические данные:</b> идентификатор устройства в приложении; отчёты о сбоях (модель телефона, версия системы и приложения, техническое описание ошибки) — чтобы исправлять ошибки; запрос к Google, настоящее ли это приложение Esep (Firebase App Check, Google Play Integrity). Приложение отправляет такой запрос, но доступ к базе по его результату мы пока не ограничиваем: данные магазина защищают вход в аккаунт и правила доступа. Владелец магазина видит список подключённых телефонов: кто на них работал, система и время последнего подключения.</li>
 </ul>
 
 <h3>Общий каталог штрихкодов</h3>
@@ -53,12 +53,12 @@
 <h3>6. Данные ваших покупателей</h3>
 <p>Если вы записываете в приложение данные покупателей (имя, телефон, долг), вы как магазин отвечаете за то, чтобы делать это законно, в том числе по Закону КР «Об информации персонального характера». Esep хранит эти данные только по вашему поручению.</p>
 
-<h3>7. Сколько храним и как удалить</h3>
+<h3 id="delete-ru">7. Сколько храним и как удалить</h3>
 <ul>
   <li>Данные хранятся, пока вы пользуетесь облаком.</li>
   <li><b>Удалить аккаунт:</b> Настройки → «Облако и устройства» → «Удалить аккаунт». Владелец удаляет аккаунт и все облачные данные магазина; продавец — только свой вход. Данные на телефоне можно удалить там же или удалив приложение.</li>
   <li>Отчёты о сбоях хранятся до 90 дней.</li>
-  <li>Если вы не можете войти в приложение, напишите на <b><a href="mailto:aiaionai19@gmail.com">aiaionai19@gmail.com</a></b> — удалим данные вручную.</li>
+  <li><b>Удаление без приложения:</b> если приложение удалено или вы не можете войти, напишите с email аккаунта на <b><a href="mailto:aiaionai19@gmail.com">aiaionai19@gmail.com</a></b> — удалим данные вручную.</li>
 </ul>
 
 <h3>8. Дети</h3>
@@ -74,14 +74,14 @@
 <p>Esep — дүкөндөр үчүн касса тиркемеси: товарларды сканерлөө, чектер, калдыктар жана отчеттор. Бул саясат тиркеме кайсы маалыматтарды иштетерин, алар кайда сакталарын жана аларды кантип өчүрүүнү түшүндүрөт. Иштеп чыгуучу: <b>Zhumaaly Nurmoldoev</b>, байланыш: <b><a href="mailto:aiaionai19@gmail.com">aiaionai19@gmail.com</a></b>.</p>
 
 <h3>1. Булутсуз маалымат телефондо калат</h3>
-<p>Дүкөн булутка туташпаса, бардык маалымат (товарлар, сатуулар, кардарлар, сменалар, жөндөөлөр) телефондо гана сакталат жана эч жакка жөнөтүлбөйт.</p>
+<p>Дүкөн булутка туташпаса, бардык маалымат (товарлар, сатуулар, кардарлар, сменалар, жөндөөлөр) телефондо гана сакталат жана эч жакка жөнөтүлбөйт. Булутсуз да тиркеме техникалык маалыматты гана (ката отчеттору жана чындыгын текшерүү, 2-бөлүмдү караңыз) жана аталыш издөөдө штрихкоддун номерин жөнөтүшү мүмкүн.</p>
 
 <h3>2. Булут синхрондоштурууда кайсы маалыматтарды алабыз</h3>
 <ul>
   <li><b>Ээсинин аккаунту:</b> email. Сырсөздү Google Firebase Authentication сактайт, биз аны көрбөйбүз.</li>
   <li><b>Сатуучулардын телефондору:</b> аноним кирүү идентификатору (атысыз жана emailсиз).</li>
   <li><b>Сиз киргизген дүкөн маалыматы:</b> товарлар жана баалар, сатуулар жана чектер, калдыктар, сменалар жана касса операциялары, жеткирүүчүлөр (аталышы, телефону, ИНН, банк реквизиттери) жана заказдар, сатуучулардын аттары (PIN шифрленген түрдө гана — хеш), кардарлар (аты, телефону, карызы, бонустары).</li>
-  <li><b>Техникалык маалымат:</b> тиркемедеги түзмөк идентификатору; ката (бузулуу) отчеттору (телефондун модели, система жана тиркеме версиясы, катанын техникалык сүрөттөмөсү) — каталарды оңдоо үчүн; тиркеменин чындыгын текшерүү (Firebase App Check).</li>
+  <li><b>Техникалык маалымат:</b> тиркемедеги түзмөк идентификатору; ката (бузулуу) отчеттору (телефондун модели, система жана тиркеме версиясы, катанын техникалык сүрөттөмөсү) — каталарды оңдоо үчүн; бул чыныгы Esep тиркемесиби деген Google'га суроо (Firebase App Check, Google Play Integrity). Тиркеме мындай суроону жөнөтөт, бирок анын жыйынтыгы боюнча базага кирүүнү азырынча чектебейбиз: дүкөндүн маалыматын аккаунтка кирүү жана кирүү эрежелери коргойт. Дүкөндүн ээси туташкан телефондордун тизмесин көрөт: анда ким иштегени, системасы жана акыркы туташкан убактысы.</li>
 </ul>
 
 <h3>Жалпы штрихкод каталогу</h3>
@@ -102,16 +102,19 @@
 <h3>6. Сатып алуучуларыңыздын маалыматы</h3>
 <p>Эгер тиркемеге сатып алуучулардын маалыматын (аты, телефону, карызы) жазсаңыз, аны мыйзамдуу кылуу үчүн, анын ичинде КР «Жеке мүнөздөгү маалымат жөнүндө» Мыйзамы боюнча, дүкөн катары сиз жооп бересиз.</p>
 
-<h3>7. Канча убакыт сактайбыз жана кантип өчүрүү керек</h3>
+<h3 id="delete-ky">7. Канча убакыт сактайбыз жана кантип өчүрүү керек</h3>
 <ul>
   <li>Маалымат сиз булутту колдонгон убакытка чейин сакталат.</li>
   <li><b>Аккаунтту өчүрүү:</b> Жөндөөлөр → «Булут жана түзмөктөр» → «Аккаунтту өчүрүү». Ээси аккаунтту жана дүкөндүн бардык булут маалыматын өчүрөт; сатуучу — өз кирүүсүн гана.</li>
   <li>Ката отчеттору 90 күнгө чейин сакталат.</li>
-  <li>Тиркемеге кире албасаңыз, <b><a href="mailto:aiaionai19@gmail.com">aiaionai19@gmail.com</a></b> дарегине жазыңыз.</li>
+  <li><b>Тиркемесиз өчүрүү:</b> тиркеме өчүрүлсө же кире албасаңыз, аккаунттун emailинен <b><a href="mailto:aiaionai19@gmail.com">aiaionai19@gmail.com</a></b> дарегине жазыңыз — маалыматты кол менен өчүрөбүз.</li>
 </ul>
 
 <h3>8. Балдар</h3>
 <p>Тиркеме дүкөндөрдүн иши үчүн арналган жана 16 жашка чейинки балдарга арналган эмес.</p>
+
+<h3>9. Өзгөртүүлөр</h3>
+<p>Бул саясаттын өзгөрүүлөрү жөнүндө тиркемеде же ушул баракта билдиребиз.</p>
 </section>
 
 <!-- ============ EN ============ -->
@@ -120,14 +123,14 @@
 <p>Esep is a point-of-sale app for shops: scanning products, receipts, stock and reports. This policy explains what data the app processes, where it is stored and how to delete it. Developer: <b>Zhumaaly Nurmoldoev</b>, contact: <b><a href="mailto:aiaionai19@gmail.com">aiaionai19@gmail.com</a></b>.</p>
 
 <h3>1. Without the cloud, data stays on the phone</h3>
-<p>If a shop does not connect to the cloud, all data (products, sales, customers, shifts, settings) is stored only on the phone and is not sent anywhere.</p>
+<p>If a shop does not connect to the cloud, all data (products, sales, customers, shifts, settings) is stored only on the phone and is not sent anywhere. Even without the cloud, the app may send technical data only (crash reports and the authenticity check, see section 2) and the barcode number when it looks up a name.</p>
 
 <h3>2. Data we receive when cloud sync is on</h3>
 <ul>
   <li><b>Owner account:</b> email address. The password is handled by Google Firebase Authentication; we never see it.</li>
   <li><b>Seller phones:</b> an anonymous sign-in identifier (no name or email).</li>
   <li><b>Shop data you enter:</b> products and prices, sales and receipts, stock, shifts and cash operations, suppliers (name, phone, tax ID, bank details) and orders, seller names (PINs are stored only as a one-way hash), customers (name, phone, debts, bonus points).</li>
-  <li><b>Technical data:</b> an in-app device identifier; crash reports (phone model, OS and app version, technical error details) to fix bugs; app integrity checks (Firebase App Check) so that only the genuine app can reach the database.</li>
+  <li><b>Technical data:</b> an in-app device identifier; crash reports (phone model, OS and app version, technical error details) to fix bugs; a request to Google asking whether this is the genuine Esep app (Firebase App Check, Google Play Integrity). The app sends this request, but we do not yet limit access to the database by its result: shop data is protected by sign-in and access rules. The shop owner sees a list of connected phones: who worked on them, the system and the time of the last connection.</li>
 </ul>
 
 <h3>Shared barcode catalog</h3>
@@ -148,12 +151,12 @@
 <h3>6. Your customers' data</h3>
 <p>If you record customer details (name, phone, debt) in the app, you as the shop are responsible for doing so lawfully, including under the Kyrgyz Law "On Personal Information". Esep stores this data only on your behalf.</p>
 
-<h3>7. Retention and deletion</h3>
+<h3 id="delete">7. Retention and deletion</h3>
 <ul>
   <li>Data is kept while you use the cloud.</li>
   <li><b>Delete your account:</b> Settings → "Cloud and devices" → "Delete account". An owner deletes the account and all of the shop's cloud data; a seller deletes only their own sign-in. Data on the phone can be deleted there too, or by uninstalling the app.</li>
   <li>Crash reports are kept for up to 90 days.</li>
-  <li>If you cannot sign in, email <b><a href="mailto:aiaionai19@gmail.com">aiaionai19@gmail.com</a></b> and we will delete the data manually.</li>
+  <li><b>Deletion without the app:</b> if you uninstalled the app or cannot sign in, write from the account's email address to <b><a href="mailto:aiaionai19@gmail.com">aiaionai19@gmail.com</a></b> and we will delete the data manually.</li>
 </ul>
 
 <h3>8. Children</h3>
